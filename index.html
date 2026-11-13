@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personal Site</title>
     <link rel="icon" href="/favicon.png" />
+    <link
+      rel="preload"
+      as="image"
+      href="/profile-600.webp"
+      imagesrcset="/profile-300.webp 300w, /profile-600.webp 600w, /profile-900.webp 900w"
+      imagesizes="(max-width: 736px) 220px, min(300px, 38dvh)"
+      fetchpriority="high"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;800;900&family=Raleway:wght@800;900&family=Source+Sans+3:wght@400&display=swap" rel="stylesheet" />
@@ -72,7 +80,17 @@
         <a href="https://en.wiktionary.org/wiki/Constantinus#Latin" target="_blank" rel="noopener" data-i18n="firstName">Konstantine</a>
         <span class="surname"><a href="https://en.wiktionary.org/wiki/%E1%83%99%E1%83%90%E1%83%AE%E1%83%90" target="_blank" rel="noopener" data-i18n="lastNameRoot">Kaha</a><a href="https://en.wiktionary.org/wiki/-%E1%83%AB%E1%83%94" target="_blank" rel="noopener" data-i18n="lastNameSuffix">dze</a></span>
       </h1>
-      <img src="/profile.jpg" alt="Konstantine Kahadze" class="profile-pic" />
+      <img
+        src="/profile-600.webp"
+        srcset="/profile-300.webp 300w, /profile-600.webp 600w, /profile-900.webp 900w"
+        sizes="(max-width: 736px) 220px, min(300px, 38dvh)"
+        width="4927"
+        height="4719"
+        fetchpriority="high"
+        loading="eager"
+        alt="Konstantine Kahadze"
+        class="profile-pic"
+      />
       <p class="bio" data-i18n="bio" data-i18n-html>Developer Experience Engineer at <a href="https://openai.com/" target="_blank" rel="noopener">OpenAI</a></p>
       <a href="/about.html" class="about-btn" data-i18n="aboutBtn">About Me</a>
     </main>
